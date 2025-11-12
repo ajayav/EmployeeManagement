@@ -20,5 +20,4 @@ app.UseHttpsRedirection();
 app.UseMiddleware<LogMiddleware>();
 
 
-
 app.Run();
