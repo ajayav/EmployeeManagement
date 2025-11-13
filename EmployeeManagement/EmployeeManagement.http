@@ -1,6 +1,12 @@
-@EmployeeManagement_HostAddress = http://localhost:5134
-
-GET {{EmployeeManagement_HostAddress}}/weatherforecast/
-Accept: application/json
+@baseUrl = http://localhost:5134
 
 ###
+# ➕ Create a new employee
+POST {{baseUrl}}/employees
+Content-Type: application/json
+
+{
+"EmployeeId":1,
+  "EmployeeName": "Ajay"
+
+}

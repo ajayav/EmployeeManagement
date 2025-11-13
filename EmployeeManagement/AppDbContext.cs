@@ -4,8 +4,15 @@ namespace EmployeeManagement;
 
 public class AppDbContext:DbContext
 {
+    public DbSet<Employee> Employees { get; set; }
     public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
     {
-        DbSet<Employee> employees= Set<Employee>();
+        
+    }
+
+    protected override void OnModelCreating(ModelBuilder modelBuilder)
+    {
+        base.OnModelCreating(modelBuilder);
+        modelBuilder.Entity<Employee>();
     }
 }
